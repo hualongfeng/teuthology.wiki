@@ -43,14 +43,14 @@ On the log log page, you can search for the `run_tasks` keyword to know that an 
 - |
   #!/usr/bin/env bash
   dhclient
-  echo "Acquire::http::proxy \"http://child-prc.intel.com:913\";">>/etc/apt/apt.conf.d/proxy.conf
-  echo "Acquire::https::proxy \"http://child-prc.intel.com:913\";">>/etc/apt/apt.conf.d/proxy.conf
+  echo "Acquire::http::proxy \"http://host:port\";">>/etc/apt/apt.conf.d/proxy.conf
+  echo "Acquire::https::proxy \"http://host:port\";">>/etc/apt/apt.conf.d/proxy.conf
   echo "nameserver 10.248.2.1" >> /etc/resolv.conf
   apt-get update
-  export http_proxy=child-prc.intel.com:913
-  export HTTP_PROXY=child-prc.intel.com:913
-  export https_proxy=child-prc.intel.com:913
-  export HTTPS_PROXY=child-prc.intel.com:913
+  export http_proxy=host:port
+  export HTTP_PROXY=host:port
+  export https_proxy=host:port
+  export HTTPS_PROXY=host:port
 
   # mount a NFS share for storing logs
   apt-get update

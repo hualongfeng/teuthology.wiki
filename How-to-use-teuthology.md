@@ -22,7 +22,7 @@ From the above, we can see that the suite is located in the `rados/standalone` d
 
 5. Email to send ssh public key to hualong.feng@intel.com. 
 
-6. Create a new branch of the current PR. If you want to use the branch binary package, the branch name must start with the keyword `intel`) (for example: the branch name is `intel-optimizing-bluestore-lock`). Or not, you can use your github repository, just change the parameter "--ceph-repo" point to your github repository. Push the branch to `git@10.239.241.166:ceph/ceph.git` (premise, there is a response in step 5;
+6. Create a new branch of the current PR. If you want to use the branch binary package, the branch name must start with the keyword `intel`) (for example: the branch name is `intel-optimizing-bluestore-lock`). Or not, you can use your github repository, just change the parameter "--ceph-repo" point to your github repository. Push the branch to `git@10.239.241.148:ceph/ceph.git` (premise, there is a response in step 5;
 
 ![1590486547298](uploads/5c1ebec41938519e79ad06bf9624f1a5/1590486547298.png)
 
