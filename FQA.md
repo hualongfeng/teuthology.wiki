@@ -16,7 +16,7 @@
 
 ![1590489114232](FQA.assets/1590489114232.png)
 
-5. Replace http://10.239.41.107 with /home/teuthworker to get log dir, run `tail -f {log dir}`
+5. Replace http://10.239.40.205 with /home/teuthworker to get log dir, run `tail -f {log dir}`
 
 ![1590489122226](FQA.assets/1590489122226.png)
 
