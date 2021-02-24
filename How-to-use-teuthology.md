@@ -22,7 +22,7 @@ From the above, we can see that the suite is located in the `rados/standalone` d
 
 5. Email to send ssh public key to hualong.feng@intel.com. 
 
-6. Create a new branch of the current PR. If you want to use the branch binary package, the branch name must start with the keyword `intel`) (for example: the branch name is `intel-optimizing-bluestore-lock`). Or not, you can use your github repository, just change the parameter "--ceph-repo" point to your github repository. Push the branch to `git@10.239.241.148:ceph/ceph.git` (premise, there is a response in step 5;
+6. Create a new branch of the current PR. If you want to use the branch binary package, the branch name must start with the keyword `intel`) (for example: the branch name is `intel-optimizing-bluestore-lock`). Or not, you can use your github repository, just change the parameter "--ceph-repo" point to your github repository. Push the branch to `git@10.239.241.148:ceph/ceph.git`(not available now) or `http://10.239.241.148/ceph/ceph.git` (premise, there is a response in step 5;
 
 ![1590486547298](uploads/5c1ebec41938519e79ad06bf9624f1a5/1590486547298.png)
 
@@ -33,7 +33,7 @@ From the above, we can see that the suite is located in the `rados/standalone` d
 ![1590486586342](uploads/911be213d8527a35bb4640a9976ba91a/1590486586342.png)
 
 8. Get a teuthology user from response email and log in to the machine to change the password.
-9. Log into the teuthology machine. (`ssh worker1@10.239.241.185 –p 22`)
+9. Log into the teuthology machine. (eg: `ssh worker1@10.239.241.185 –p 22`)
 10. Copy ~ / expamle.sh into a script file of your own. example: `cp ~/example.sh ~/test.sh`
 11. Modify the script file copied in step 10. example:
 
